@@ -46,8 +46,10 @@ bin/
 !/Modelos/
 !/Modelos/*.txt
 
-# Downloaded ONNX model files
-**/Modelos/*.onnx
+# Keep model download notes, ignore downloaded model files
+**/Modelos/*
+!**/Modelos/
+!**/Modelos/*.txt
 
 # Java and Gradle outputs
 **/build/
