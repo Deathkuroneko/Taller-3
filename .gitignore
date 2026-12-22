@@ -46,6 +46,9 @@ bin/
 !/Modelos/
 !/Modelos/*.txt
 
+# Downloaded ONNX model files
+**/Modelos/*.onnx
+
 # Java and Gradle outputs
 **/build/
 **/out/
