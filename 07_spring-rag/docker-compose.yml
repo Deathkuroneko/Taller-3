@@ -6,8 +6,4 @@ services:
       - "6333:6333"
       - "6334:6334"
     volumes:
-      - qdrant_storage:/qdrant/storage
-
-volumes:
-  qdrant_storage:
-  
+      - C:/Users/death/qdrant_storage:/qdrant/storage

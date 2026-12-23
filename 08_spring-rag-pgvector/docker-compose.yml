@@ -1,0 +1,15 @@
+name: spring-rag-pgvector
+services:
+  postgres:
+    image: pgvector/pgvector:pg17
+    environment:
+      POSTGRES_DB: rag
+      POSTGRES_USER: rag
+      POSTGRES_PASSWORD: rag
+    ports:
+      - "5433:5432"
+    volumes:
+      - pgvector_storage:/var/lib/postgresql/data
+
+volumes:
+  pgvector_storage:

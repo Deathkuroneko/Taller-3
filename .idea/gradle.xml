@@ -13,7 +13,8 @@
             <option value="$PROJECT_DIR$/03_langchain4j" />
             <option value="$PROJECT_DIR$/04_spring-ai" />
             <option value="$PROJECT_DIR$/05_spring-prompt" />
-            <option value="$PROJECT_DIR$/7_spring-rag" />
+            <option value="$PROJECT_DIR$/07_spring-rag" />
+            <option value="$PROJECT_DIR$/08_spring-rag-pgvector" />
           </set>
         </option>
         <option name="myGradleHome" value="" />

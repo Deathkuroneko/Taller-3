@@ -1,0 +1,1 @@
+# https://huggingface.co/MintplexLabs/multilingual-e5-small

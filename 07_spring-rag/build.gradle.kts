@@ -29,7 +29,8 @@ dependencies {
     //--embeddings
     implementation("org.springframework.ai:spring-ai-starter-model-transformers")
     // Source: https://mvnrepository.com/artifact/io.qdrant/client
-    implementation("io.qdrant:client:1.20.1")
+    implementation("io.qdrant:client:1.21.0")
+    //implementation ("org.springframework.ai:spring-ai-starter-vector-store-qdrant")
 }
 
 
